@@ -1,0 +1,4 @@
+interface:
+  display_name: "GitHub Repo Quality Check"
+  short_description: "Check repo trust before using it."
+  default_prompt: "Assess this GitHub repository before recommending or building on it. Include stars, forks, activity, issue discussion, risk flags, and better alternatives."
